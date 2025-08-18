@@ -48,7 +48,8 @@
 
 - ✉️ **Email:** santiagolehnert2016@gmail.com  
 - 💼 **LinkedIn:** http://www.linkedin.com/in/santiago-agust%C3%ADn-lehnert-a0ab28378  
-- 🖥 **Portafolio:** *(próximamente)*  
+- 🖥 **Portafolio:**
+https://santiagolehnert.netlify.app
 
 ---
 
