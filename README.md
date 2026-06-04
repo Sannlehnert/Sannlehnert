@@ -1,58 +1,97 @@
-# 👋 ¡Hola! Soy Santiago Agustin Lehnert
+# 👋 Hola, soy Santiago Agustin Lehnert
 
-💻 **Desarrollador Full Stack en formación**  
-📍 Neuquen, Neuquen – Argentina  
-🎯 Apasionado por crear soluciones tecnológicas que generen impacto real
+💻 Desarrollador Web Full Stack
+
+Soy estudiante de Desarrollo de Software Full Stack y me especializo en la creación de aplicaciones web utilizando React, Node.js y MySQL.
+
+Me interesa el desarrollo de sistemas de gestión, aplicaciones empresariales y soluciones que permitan resolver problemas reales mediante software escalable y mantenible.
 
 ---
 
 ## 🚀 Sobre mí
 
-- 🎓 Actualmente estudio **Desarrollo de Software Full Stack** en el *Instituto Técnico Superior de Cipolletti*.
-- 🧠 Conocimientos en **HTML, CSS, JavaScript, React, Node.js y MySQL**.
-- 🔭 He desarrollado proyectos como **sistemas de gestión para gimnasios** y **plataformas con login y control financiero**.
-- 📈 Objetivo: Convertirme en un profesional capacitado para trabajar en **desarrollo web full stack**.
-- 💡 Me caracterizo por **aprendizaje constante, pensamiento lógico y proactividad**.
+🎓 Estudiante de Desarrollo de Software Full Stack.
+
+💡 Experiencia desarrollando aplicaciones con frontend y backend separados, bases de datos relacionales y sistemas de autenticación.
+
+📚 Actualmente continúo profundizando mis conocimientos en desarrollo web, arquitectura de software y buenas prácticas de programación.
+
+🎯 Mi objetivo es incorporarme profesionalmente al mundo del desarrollo de software y participar en proyectos de alto impacto.
 
 ---
 
-## 🛠 Tecnologías y Herramientas
+## 🛠 Tecnologías
 
-**Frontend:**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  
+### Frontend
 
-**Backend:**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)  
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)  
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Vite
 
-**Otros:**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
+### Backend
+
+- Node.js
+- Express.js
+
+### Bases de Datos
+
+- MySQL
+
+### Herramientas
+
+- Git
+- GitHub
+- Visual Studio Code
 
 ---
 
 ## 📌 Proyectos Destacados
 
-- 🏋️ **Sistema de Gestión para Gimnasios** – Frontend en React, Backend en Node.js y MySQL.  
-- 💳 **Plataforma con login y gestión financiera** – Control de usuarios y reportes.  
-- 🌐 **RomaMora Mejorado** – Página web optimizada con React y Vite.  
+### 🏋️ Sistema de Gestión para Gimnasios
 
-*(Puedes ver más en mis repositorios)*
+Aplicación full stack para la administración de clientes, pagos, membresías y reportes.
+
+**Tecnologías:** React, Node.js, MySQL
 
 ---
 
-## 📫 Cómo contactarme
+### 💳 Plataforma de Gestión Financiera
 
-- ✉️ **Email:** santiagolehnert2016@gmail.com  
-- 💼 **LinkedIn:** http://www.linkedin.com/in/santiago-agust%C3%ADn-lehnert-a0ab28378  
-- 🖥 **Portafolio:**
+Sistema con autenticación de usuarios, control financiero y visualización de información administrativa.
+
+**Tecnologías:** React, Node.js, MySQL
+
+---
+
+### 🌐 RomaMora
+
+Sitio web optimizado utilizando React y Vite, con mejoras de rendimiento y experiencia de usuario.
+
+**Tecnologías:** React, JavaScript, Vite
+
+---
+
+## 📈 Actualmente Aprendiendo
+
+- Arquitectura de Software
+- Desarrollo Backend Avanzado
+- Vue.js
+- Buenas Prácticas de Desarrollo
+
+---
+
+## 📫 Contacto
+
+📧 Email: santiagolehnert2016@gmail.com
+
+💼 LinkedIn:
+www.linkedin.com/in/santiagolehnert
+
+🌐 Portfolio:
 https://santiagolehnert.netlify.app
 
 ---
 
-⭐ *Siempre abierto a colaborar en proyectos interesantes y aprender nuevas tecnologías.*
-
-
+⭐ Siempre abierto a nuevas oportunidades, proyectos desafiantes y colaboraciones dentro del mundo del desarrollo de software.
