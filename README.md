@@ -1,97 +1,37 @@
-# 👋 Hola, soy Santiago Agustin Lehnert
+![Santiago Lehnert — Full Stack Developer](./assets/banner.svg)
 
-💻 Desarrollador Web Full Stack
+## Building software for real-world problems.
 
-Soy estudiante de Desarrollo de Software Full Stack y me especializo en la creación de aplicaciones web utilizando React, Node.js y MySQL.
+Full Stack Developer based in Neuquén, Argentina. I build business applications, REST APIs and digital products with a focus on maintainable code, data integrity and software quality.
 
-Me interesa el desarrollo de sistemas de gestión, aplicaciones empresariales y soluciones que permitan resolver problemas reales mediante software escalable y mantenible.
+Desarrollador Full Stack en formación, con segundo año finalizado de la Tecnicatura Superior en Desarrollo de Software Full Stack. Trabajo en proyectos individuales y colaborativos, desde la lógica de negocio hasta la interfaz y las pruebas.
 
----
+[Portfolio](https://santiagolehnert.netlify.app) · [LinkedIn](https://www.linkedin.com/in/santiago-agust%C3%ADn-lehnert-a0ab28378) · [Email](mailto:santiagolehnert2016@gmail.com)
 
-## 🚀 Sobre mí
+## 01 / Technical stack
 
-🎓 Estudiante de Desarrollo de Software Full Stack.
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | TypeScript · JavaScript · Vue 3 · React · Vite · Tailwind CSS |
+| Backend | Node.js · NestJS · Express · REST APIs · OpenAPI |
+| Data | PostgreSQL · MySQL · MariaDB · Prisma · Knex |
+| Integration & quality | RabbitMQ · Socket.IO · Zod · Jest · Vitest · Docker · Git |
 
-💡 Experiencia desarrollando aplicaciones con frontend y backend separados, bases de datos relacionales y sistemas de autenticación.
+## 02 / Selected work
 
-📚 Actualmente continúo profundizando mis conocimientos en desarrollo web, arquitectura de software y buenas prácticas de programación.
+| Project | Focus | Links |
+| :--- | :--- | :--- |
+| **Ferrepatagonia Industrial** | Academic team project: industrial commerce, account credit, transactions and role-based access. | [Code](https://github.com/Sannlehnert/ferrepatagonia-industrial) |
+| **Studio Gestión** | Class management, subscriptions, attendance, dynamic QR and operational audit. In development. | [Code](https://github.com/Sannlehnert/studio-gestion) |
+| **Decision Lab** | Decision tracking, analytics, authentication and documented REST API. | [Frontend](https://github.com/Sannlehnert/decision-analytics-frontend) · [Backend](https://github.com/Sannlehnert/decision-analytics-backend) · [Demo](https://decision-lab-self.vercel.app) |
+| **Jineteando Zapala** | Administrable digital catalog with Vue, Supabase and PostgreSQL RLS. | [Code](https://github.com/Sannlehnert/jineteando-zapala) · [Demo](https://jineteandozapala.pages.dev) |
+| **Carrito de Comidas** | Real-time kitchen and cashier order workflow with Socket.IO. | [Frontend](https://github.com/Sannlehnert/CarritoComidasFrontend) · [Backend](https://github.com/Sannlehnert/CarritoComidasBackend) |
+| **RutaBase** | Delivery pricing tool with configurable costs and local persistence. Frontend-only MVP. | [Code](https://github.com/Sannlehnert/calculadora-envios) · [Demo](https://rutabase.netlify.app) |
 
-🎯 Mi objetivo es incorporarme profesionalmente al mundo del desarrollo de software y participar en proyectos de alto impacto.
+More work: [Event-driven helpdesk](https://github.com/Sannlehnert/tp-comunicacion-eventos-rabbitmq) · [Inspection API](https://github.com/Sannlehnert/inspection-project) · [Devise](https://github.com/Sannlehnert/Devise)
 
----
+## 03 / Development focus
 
-## 🛠 Tecnologías
+Backend architecture · Business logic · System integration · Automated testing · Collaborative development
 
-### Frontend
-
-- HTML5
-- CSS3
-- JavaScript
-- React
-- Vite
-
-### Backend
-
-- Node.js
-- Express.js
-
-### Bases de Datos
-
-- MySQL
-
-### Herramientas
-
-- Git
-- GitHub
-- Visual Studio Code
-
----
-
-## 📌 Proyectos Destacados
-
-### 🏋️ Sistema de Gestión para Gimnasios
-
-Aplicación full stack para la administración de clientes, pagos, membresías y reportes.
-
-**Tecnologías:** React, Node.js, MySQL
-
----
-
-### 💳 Plataforma de Gestión Financiera
-
-Sistema con autenticación de usuarios, control financiero y visualización de información administrativa.
-
-**Tecnologías:** React, Node.js, MySQL
-
----
-
-### 🌐 RomaMora
-
-Sitio web optimizado utilizando React y Vite, con mejoras de rendimiento y experiencia de usuario.
-
-**Tecnologías:** React, JavaScript, Vite
-
----
-
-## 📈 Actualmente Aprendiendo
-
-- Arquitectura de Software
-- Desarrollo Backend Avanzado
-- Vue.js
-- Buenas Prácticas de Desarrollo
-
----
-
-## 📫 Contacto
-
-📧 Email: santiagolehnert2016@gmail.com
-
-💼 LinkedIn:
-www.linkedin.com/in/santiagolehnert
-
-🌐 Portfolio:
-https://santiagolehnert.netlify.app
-
----
-
-⭐ Siempre abierto a nuevas oportunidades, proyectos desafiantes y colaboraciones dentro del mundo del desarrollo de software.
+**Open to Junior Full Stack and Backend Developer opportunities.**
