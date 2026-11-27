@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">Santiago Lehnert — Full Stack Developer</title><desc id="desc">Minimal dark banner with a cobalt blue geometric accent.</desc>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#94A3B8" stroke-opacity=".07"/></pattern><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#0D1117"/></linearGradient></defs>
+<rect width="1200" height="380" rx="14" fill="url(#bg)"/><rect width="1200" height="380" rx="14" fill="url(#grid)"/>
+<rect x="48" y="43" width="9" height="9" fill="#7194FF"/><text x="70" y="53" font-family="monospace" font-size="16" letter-spacing="2" fill="#B3C0D1">SOFTWARE DEVELOPMENT / ARGENTINA</text>
+<text x="45" y="133" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2" fill="#F5F2E9">Santiago</text><text x="44" y="217" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" letter-spacing="-4" fill="#F5F2E9">Lehnert.</text>
+<text x="50" y="263" font-family="monospace" font-size="25" fill="#91ADFF">Full Stack Developer</text>
+<g fill="none" stroke="#7194FF"><path d="M969 76L886 171L969 266M1020 76L937 171L1020 266" stroke-width="3"/><path d="M1055 50V291M849 171H1110" stroke-opacity=".26" stroke-dasharray="6 9"/><circle cx="1055" cy="171" r="4" fill="#7194FF"/></g>
+<path d="M48 307H1152" stroke="#8291A6" stroke-opacity=".35"/><text x="50" y="344" font-family="monospace" font-size="14" letter-spacing="2" fill="#B3C0D1">BUILD. SOLVE. ITERATE.</text><text x="1150" y="344" text-anchor="end" font-family="monospace" font-size="14" letter-spacing="2" fill="#B3C0D1">NEUQUÉN, AR</text>
+</svg>
